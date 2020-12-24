@@ -1,0 +1,14 @@
+# Welcome to Prometheus Project Wiki
+
+The Prometheus Project is the network and other technologies' layout for my [Virtual Private Server](https://en.wikipedia.org/wiki/Virtual_private_server) Prometheus.
+
+Prometheus is hosted on the cloud infrastructure provider [Digital Ocean](https://www.digitalocean.com/) and this wiki contains all the information and strategies used for the provisioning and maintenance of the VPS
+
+Below are the important factors of Prometheus laid out in different sections:
+
+[Applications & Deployment](None)
+
+[Provisioning](None)
+
+[Security](None)
+
