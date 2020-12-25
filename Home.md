@@ -16,3 +16,5 @@ Below are the important factors of Prometheus laid out in different sections:
 
 [Security](Security)
 
+[Setup](Setup)
+
