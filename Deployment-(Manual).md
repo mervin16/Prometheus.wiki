@@ -53,9 +53,11 @@ server {
 ```
 Here we are using `www.domain.com` and port `8080` as an example but use the given port and domain name for the application.
 
-5. Verify the validity of the nginx configuration with `nginx -t`
-6. If the configuration is valid, run the command `service nginx restart` to restart the service.
-7. The application should now be available at http://www.domain.com
+5. Navigate to /etc/nginx/sites-enabled
+6. Enter command `ln -s ../sites-available/www.domain.com .`
+7. Verify the validity of the nginx configuration with `nginx -t`
+8. If the configuration is valid, run the command `service nginx restart` to restart the service.
+9. The application should now be available at http://www.domain.com
 
 ## Configuring Let's Encrypt SSL Certificate
 
