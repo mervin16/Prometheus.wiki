@@ -6,7 +6,9 @@ Prometheus is hosted on the cloud infrastructure provider [Digital Ocean](https:
 
 Below are the important factors of Prometheus laid out in different sections:
 
-[Applications & Deployment](Applications-&-Deployment)
+[Applications](Applications)
+
+[Deployment](Deployment)
 
 [Monitoring](Monitoring)
 
