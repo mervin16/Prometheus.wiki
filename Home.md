@@ -8,9 +8,9 @@ Below are the important factors of Prometheus laid out in different sections:
 
 [Applications](Applications)
 
-[Deployment (Automatic)](Deployment)
+[Deployment (Automation)](Deployment-(Automation))
 
-[Deployment (Manual)](Deployment)
+[Deployment (Manual)](Deployment-(Manual))
 
 [Monitoring](Monitoring)
 
