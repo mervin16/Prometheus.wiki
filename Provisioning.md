@@ -1,4 +1,4 @@
-Provisioning of Prometheus and Helios (the sandbox version of Prometheus) is done using [Terraform](https://www.terraform.io/).
+Provisioning of Prometheus and Mercer (the sandbox version of Prometheus) is done using [Terraform](https://www.terraform.io/).
 
 ## Provisioning Setup
 
